@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Spring Boot
+target/
+
+# React
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
